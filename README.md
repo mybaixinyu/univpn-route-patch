@@ -32,8 +32,9 @@ Create a patched copy from a supported original:
 python3 patch_univpncs.py apply "/path/to/original/UniVPNCS" "/path/to/UniVPNCS.patched"
 ```
 
-The utility writes a separate output file; it does not install or restart
-UniVPN. Keep an untouched original and verify the resulting file before use.
+Choose an output path different from the original: an existing file at the
+output path is overwritten. The utility does not install or restart UniVPN.
+Keep an untouched original and verify the resulting file before use.
 
 ### Caution
 
@@ -64,7 +65,7 @@ python3 patch_univpncs.py status "/path/to/UniVPNCS"
 python3 patch_univpncs.py apply "/path/to/original/UniVPNCS" "/path/to/UniVPNCS.patched"
 ```
 
-工具只写入单独的输出文件，不会安装补丁或重启 UniVPN。请保留未经修改的原文件，并在使用前验证输出文件。
+输出路径必须与原文件不同；如果目标文件已存在，工具会覆盖它。工具不会安装补丁或重启 UniVPN。请保留未经修改的原文件，并在使用前验证输出文件。
 
 ### 注意事项
 
